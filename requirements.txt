@@ -1,0 +1,10 @@
+# Install:  pip install -r requirements.txt
+# Then:     python -m spacy download en_core_web_sm
+# Lock exact versions after a successful install:  pip freeze > requirements.lock.txt
+
+google-genai>=2.9.0     # Google Gen AI SDK  (from google import genai)
+google-adk>=2.3.0       # ADK: the agent framework (root_agent in coppa_agent/)
+gradio>=5.0           # local web page for human review (Phase 6)
+spacy>=3.8.0            # local name recognition; runs on-machine, no text sent out
+pyyaml>=6.0             # reads config.yaml
+pytest>=8.0             # tests

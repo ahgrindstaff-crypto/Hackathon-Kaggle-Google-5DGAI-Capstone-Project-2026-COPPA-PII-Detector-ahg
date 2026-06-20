@@ -1,0 +1,23 @@
+model_name: gemini-2.5-flash
+roster_file: roster.local.txt          # local only, git-ignored
+student_id_pattern: '\b\d{8}\b'        # Blue Valley: 8-digit student IDs
+
+placeholders:
+  name: '[[STUDENT_NAME]]'
+  email: '[[EMAIL]]'
+  phone: '[[PHONE]]'
+  student_id: '[[STUDENT_ID]]'
+  address: '[[ADDRESS]]'
+  dob: '[[DATE_OF_BIRTH]]'
+  gov_id: '[[GOV_ID]]'
+
+policy_flags:                          # district board policy; edit per district
+  forums_groups_chat: true
+  full_name_accounts: true
+  last_name_disclosure: true
+  chat_platform_keywords:
+    - discord
+    - slack
+    - forum
+    - message board
+    - chat room

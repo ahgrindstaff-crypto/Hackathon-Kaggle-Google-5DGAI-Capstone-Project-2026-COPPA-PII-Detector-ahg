@@ -1,0 +1,6 @@
+# Sample roster format. Copy this file to roster.local.txt and replace with your real class.
+# One student per line. First and last name. roster.local.txt is git-ignored and never sent
+# anywhere — it is used only for local name matching.
+Pat Sample
+Alex Example
+Jordan Placeholder

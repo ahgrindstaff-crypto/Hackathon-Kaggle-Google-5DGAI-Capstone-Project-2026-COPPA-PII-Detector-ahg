@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <rect x="0" y="0" width="1600" height="120" fill="#0f172a"/>
+  <text x="60" y="58" fill="#ffffff" font-size="40" font-weight="700">COPPA / PII Screener</text>
+  <text x="60" y="96" fill="#94a3b8" font-size="22">Local-first student-data screening for teachers · detect on-device, review with AI, approve by hand</text>
+  <text x="1540" y="74" text-anchor="end" fill="#5eead4" font-size="20">Google ADK agent · Gemini</text>
+  <text x="60" y="170" fill="#0d9488" font-size="22" font-weight="700">ON YOUR MACHINE — offline, no network</text>
+  <text x="900" y="170" fill="#6366f1" font-size="22" font-weight="700">SENT TO THE MODEL — masked text only</text>
+  <rect x="60" y="200" width="220" height="110" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="170" y="248" text-anchor="middle" fill="#0f172a" font-size="22" font-weight="700">Your input</text>
+  <text x="170" y="278" text-anchor="middle" fill="#475569" font-size="17">classroom text or file</text>
+  <rect x="320" y="200" width="240" height="110" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="440" y="240" text-anchor="middle" fill="#0f172a" font-size="22" font-weight="700">Local detector</text>
+  <text x="440" y="268" text-anchor="middle" fill="#475569" font-size="16">regex · roster · spaCy</text>
+  <text x="440" y="290" text-anchor="middle" fill="#475569" font-size="16">+ policy keywords</text>
+  <rect x="600" y="200" width="240" height="110" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="720" y="240" text-anchor="middle" fill="#0f172a" font-size="22" font-weight="700">Mask</text>
+  <text x="720" y="268" text-anchor="middle" fill="#475569" font-size="16">names, emails, IDs →</text>
+  <text x="720" y="290" text-anchor="middle" fill="#475569" font-size="16">[[PLACEHOLDERS]]</text>
+  <g stroke="#0d9488" stroke-width="3" fill="none" marker-end="url(#ah)">
+    <line x1="280" y1="255" x2="318" y2="255"/>
+    <line x1="560" y1="255" x2="598" y2="255"/>
+  </g>
+  <line x1="880" y1="150" x2="880" y2="640" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="880" y="680" text-anchor="middle" fill="#dc2626" font-size="20" font-weight="700">PRIVACY BOUNDARY</text>
+  <text x="880" y="706" text-anchor="middle" fill="#dc2626" font-size="17">raw student data never crosses</text>
+  <g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#ah2)">
+    <line x1="840" y1="255" x2="938" y2="255"/>
+  </g>
+  <text x="889" y="240" text-anchor="middle" fill="#334155" font-size="15">masked text</text>
+  <rect x="940" y="200" width="300" height="110" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="1090" y="240" text-anchor="middle" fill="#0f172a" font-size="22" font-weight="700">Gemini review</text>
+  <text x="1090" y="268" text-anchor="middle" fill="#475569" font-size="16">re-identifiable students,</text>
+  <text x="1090" y="290" text-anchor="middle" fill="#475569" font-size="16">policy gray areas → JSON</text>
+  <rect x="1280" y="225" width="260" height="60" rx="30" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="1410" y="252" text-anchor="middle" fill="#dc2626" font-size="16" font-weight="700">before-model guardrail</text>
+  <text x="1410" y="272" text-anchor="middle" fill="#b91c1c" font-size="14">blocks the call if anything leaks</text>
+  <g stroke="#6366f1" stroke-width="3" fill="none" marker-end="url(#ah3)">
+    <line x1="1240" y1="255" x2="1278" y2="255"/>
+  </g>
+  <rect x="320" y="430" width="240" height="100" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="440" y="470" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700">Combined findings</text>
+  <text x="440" y="498" text-anchor="middle" fill="#475569" font-size="16">local + model, labeled</text>
+  <text x="440" y="518" text-anchor="middle" fill="#475569" font-size="16">privacy vs policy</text>
+  <rect x="640" y="430" width="260" height="100" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+  <text x="770" y="470" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700">You approve each fix</text>
+  <text x="770" y="498" text-anchor="middle" fill="#475569" font-size="16">nothing changes</text>
+  <text x="770" y="518" text-anchor="middle" fill="#475569" font-size="16">without you</text>
+  <rect x="980" y="430" width="260" height="100" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="1110" y="470" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700">Clean copy + report</text>
+  <text x="1110" y="498" text-anchor="middle" fill="#475569" font-size="16">safe to keep or share;</text>
+  <text x="1110" y="518" text-anchor="middle" fill="#475569" font-size="16">no raw values in report</text>
+  <g stroke="#334155" stroke-width="3" fill="none">
+    <path d="M720 310 L720 380 L560 380 L560 428" marker-end="url(#ah)"/>
+    <path d="M1090 310 L1090 380 L560 380"/>
+    <line x1="560" y1="480" x2="638" y2="480" marker-end="url(#ah)"/>
+    <line x1="900" y1="480" x2="978" y2="480" marker-end="url(#ah)"/>
+  </g>
+  <rect x="60" y="770" width="1480" height="80" rx="12" fill="#0f172a"/>
+  <text x="90" y="805" fill="#5eead4" font-size="18" font-weight="700">Built as a Google ADK SequentialAgent</text>
+  <text x="90" y="832" fill="#cbd5e1" font-size="17">Step 1: local mask agent (no model) → writes masked text to shared state    ·    Step 2: Gemini review agent reads only the masked text</text>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#0d9488" stroke-width="1.6"/></marker>
+    <marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#334155" stroke-width="1.6"/></marker>
+    <marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#6366f1" stroke-width="1.6"/></marker>
+  </defs>
+</svg>
